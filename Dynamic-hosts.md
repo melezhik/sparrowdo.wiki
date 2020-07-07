@@ -41,7 +41,7 @@ package-install "nano";
 ```
 
 ## Run Sparrowdo
-`sparrowdo --host=hosts.raku --boostrap`
+`sparrowdo --host=hosts.raku --bootstrap`
 
 ## Check builds in Sparky UI
 

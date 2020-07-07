@@ -42,6 +42,12 @@ package-install "nano";
 ]
 ```
 
+Hosts specification. Hosts file should be a Raku code returning an Array of hosts, where host is a one of the following:
+
+* `localhost` - localhost, run Sparrowdo as is, no remote execution
+* `hostname` - remotehost, run Sparrowdo on remote host `hostname` using ssh protocol
+* `docker:name` - docker, run Sparrowdo on docker container, named `name` using `docker exec`
+
 ## Run Sparrowdo
 `sparrowdo --host=hosts.raku --bootstrap`
 

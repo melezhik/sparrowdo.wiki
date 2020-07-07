@@ -1,5 +1,7 @@
 # Dynamic hosts management
 
+How to manage dynamic hosts with Sparrowdo
+
 ## Install Sparky
 
 ```

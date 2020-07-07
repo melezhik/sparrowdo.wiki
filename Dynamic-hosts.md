@@ -21,14 +21,22 @@ nohup raku bin/sparky-web.pl6 &
 
 `zef install https://github.com/melezhik/sparrowdo.git`
 
+## Create sparrowdo scenario
+
+`$ nano sparrowfile`
+
+```raku
+package-install "nano";
+```
+
 ## Setup hosts
 
 `$ nano hosts.raku`
 ```raku
 [
-  "127.0.0.1",
-  "192.168.0.1",
-  "docker:webapp",
+  "localhost", # run on localhost
+  "192.168.0.1", # run on remove host using ssh
+  "docker:webapp", # run on docker container, named `webapp`
 ]
 ```
 

@@ -2,20 +2,42 @@
 
 ## Install Sparky
 
+```
+git clone https://github.com/melezhik/sparky.git
+cd sparky
+zef install .
+
+# Initialize Sparky DB
+raku db-init.pl6
+
+# Run Sparky daemon
+nohup sparkyd &
+
+# Run Sparky Web UI
+nohup raku bin/sparky-web.pl6 &
+```
+
 ## Install Sparrowdo
 
-## Initialize Sparky database
-
-## Run Sparky deamon
-
-## Run Sparky Web UI
+`zef install https://github.com/melezhik/sparrowdo.git`
 
 ## Setup hosts
 
+`$ nano hosts.raku`
+```raku
+[
+  "127.0.0.1",
+  "192.168.0.1",
+  "docker:webapp",
+]
+```
+
 ## Run Sparrowdo
+`sparrowdo --host=hosts.raku --boostrap`
 
 ## Check builds in Sparky UI
 
-
+* Go to 127.0.0.1:3000
+* Check queue and recent builds
 
 

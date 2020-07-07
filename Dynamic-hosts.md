@@ -48,6 +48,6 @@ package-install "nano";
 ## Check builds in Sparky UI
 
 * Go to 127.0.0.1:3000
-* Check queue and recent builds
+* Check queue and recent builds tabs
 
 

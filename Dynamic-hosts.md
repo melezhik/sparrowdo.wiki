@@ -35,7 +35,7 @@ package-install "nano";
 ```raku
 [
   "localhost", # run on localhost
-  "192.168.0.1", # run on remove host using ssh
+  "192.168.0.1", # run on remote host using ssh
   "docker:webapp", # run on docker container, named `webapp`
 ]
 ```

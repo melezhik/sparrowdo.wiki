@@ -8,11 +8,12 @@ How to provision dynamic hosts with Sparrowdo and Sparky
 
 * `localhost` (the same machine)
 
+* `remote hosts` (ssh)
+
 # OS supported
 
 most of Linuxes, see https://github.com/melezhik/sparrowdo/blob/master/resources/bootstrap.sh
 
-* `remote hosts` (ssh)
 
 ## Install Sparky
 

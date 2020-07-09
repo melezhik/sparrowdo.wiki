@@ -102,7 +102,7 @@ sparrowdo --sparrowfile=database.raku --tags=database,prod --host=hosts.raku
 
 As Terrafrom keeps hosts configuration in `state` JSON file, it's very easy to parse it and feed hosts into sparrowdo:
 
-`hosts.raku`
+`hosts.raku:`
 
 ```raku
 use JSON::Tiny;

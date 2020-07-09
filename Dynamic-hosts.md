@@ -2,6 +2,18 @@
 
 How to provision dynamic hosts with Sparrowdo and Sparky
 
+# Hosts supported
+
+* `docker` (docker instances on the same machine)
+
+* `localhost` (the same machine)
+
+# OS supported
+
+most of Linuxes, see https://github.com/melezhik/sparrowdo/blob/master/resources/bootstrap.sh
+
+* `remote hosts` (ssh)
+
 ## Install Sparky
 
 ```

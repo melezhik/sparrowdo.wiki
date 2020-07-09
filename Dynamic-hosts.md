@@ -22,7 +22,8 @@ nohup raku bin/sparky-web.pl6 &
 ## Install Sparrowdo
 
 ```bash
-zef install https://github.com/melezhik/sparrow6.git` # we will need blade edge version
+# # we will need blade edge versions
+zef install https://github.com/melezhik/sparrow6.git 
 zef install https://github.com/melezhik/sparrowdo.git
 ```
 

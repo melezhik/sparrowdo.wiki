@@ -6,7 +6,7 @@ How to provision dynamic hosts with Sparrowdo and Sparky
 
 * `docker` 
 
-Docker instances on the same machine. Using `docker exec`
+Docker instances on the same machine. Using `docker exec`.
 
 * `localhost` 
 

@@ -87,3 +87,9 @@ One can attach more then one tag using `,` separator:
 ```raku
  %( tag => "database,dev" );
 ```
+
+One can filter out certain hosts by providing `--tags` cli option:
+
+```raku
+sparrowdo --sparrowfile=database.raku --tags=database,prod --host=hosts.raku
+```

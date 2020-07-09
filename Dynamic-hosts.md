@@ -56,4 +56,34 @@ Hosts specification. Hosts file should be a Raku code returning an Array of host
 * Go to 127.0.0.1:3000
 * Check queue and recent builds tabs
 
+# Advanced topics
 
+## Tags
+
+Tags are symbolic labels attached to hosts, allow to separate one host from another.
+
+To assign tag one need to declare hosts in `host` file using Raku Hash notation:
+
+```raku
+[
+   %( host => "192.168.0.1", tags => "loadbalancer" ),
+   %( host => "192.168.0.2", tags => "frontend" ),
+   %( host => "192.168.0.3", tags => "database" ),
+]
+```
+
+To handle tag, use `tags()` function within sparrowdo scenario:
+
+```raku
+if tags()<loadbalancer> or tags()<frontend> {
+  package-install "nginx";
+} elsif tags()<database> {
+  package-install "mysql";
+}
+```
+
+One can attach more then one tag using `,` separator:
+
+```raku
+ %( tag => "database,dev" );
+```

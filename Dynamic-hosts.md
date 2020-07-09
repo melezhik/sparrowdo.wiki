@@ -1,6 +1,6 @@
 # Dynamic hosts management
 
-How to manage dynamic hosts with Sparrowdo
+How to provision dynamic hosts with Sparrowdo and Sparky
 
 ## Install Sparky
 

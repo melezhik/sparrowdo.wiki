@@ -80,8 +80,6 @@ Hosts specification. Hosts file should be a Raku code returning an Array of host
 
 * Check queue and recent builds tabs
 
-![sparky deployments](https://raw.githubusercontent.com/melezhik/images/master/sparky-hosts.png)
-
 # Advanced topics
 
 ## Tags

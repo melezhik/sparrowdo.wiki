@@ -14,7 +14,7 @@ The same machine.
 
 * `remote hosts` 
 
-Ssh. 
+Ssh protocol.
 
 # OS supported
 

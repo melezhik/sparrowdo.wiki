@@ -20,6 +20,9 @@ Ssh protocol.
 
 Most of Linuxes, see [bootstrap.sh](https://github.com/melezhik/sparrowdo/blob/master/resources/bootstrap.sh)
 
+# How to
+
+This section describes how to run Sparrowdo scenarios in asynchronous mode, using Sparky backend. 
 
 ## Install Sparky
 
@@ -72,19 +75,28 @@ Hosts specification. Hosts file should be a Raku code returning an Array of host
 * `docker:name` - docker, run Sparrowdo on docker container, named `name` using `docker exec`
 
 ## Run Sparrowdo
+
 `sparrowdo --host=hosts.raku --bootstrap`
+
+This command run sparrowdo scenario asynchronously for all hosts defined in host file.
 
 ## Check builds in Sparky UI
 
-* Go to 127.0.0.1:3000
+To track build execution, use Sparky web interface.
+
+* Go to http://127.0.0.1:3000
 
 * Check queue and recent builds tabs
+
+Queue tab contains a list of builds to be executed.
+
+Recent build tab contains a list of currently executed builds.
 
 # Advanced topics
 
 ## Tags
 
-Tags are symbolic labels attached to hosts, allow to separate one host from another.
+Tags are symbolic labels attached to hosts, tags allow to separate one hosts from another.
 
 To assign tag one need to declare hosts in `host` file using Raku Hash notation:
 
@@ -118,7 +130,14 @@ One can filter out certain hosts by providing `--tags` cli option:
 sparrowdo --sparrowfile=database.raku --tags=database,prod --host=hosts.raku
 ```
 
-## Terraform integration
+This command will queus builds only for hosts having `database` and `prod` tags.
+
+## Existing IAAS tools integration
+
+Sparrowdo integrates well with some well known infrastructure provision tools, for examle with Terraform. Main workflow is one
+first deploy cloud infrastructure using a dedicated tool, and then provision hosts using Sparrowdo.
+
+### Terraform intsegration
 
 As Terrafrom keeps hosts configuration in `state` JSON file, it's very easy to parse it and feed hosts into sparrowdo:
 

@@ -96,7 +96,10 @@ Recent build tab contains a list of currently executed builds.
 
 ## Tags
 
-Tags are symbolic labels attached to hosts, tags allow to separate one hosts from another.
+Tags are symbolic labels attached to hosts, tags allow to: 
+
+* separate one hosts from another.
+* pass key/value pairs to hosts configurations
 
 To assign tag one need to declare hosts in `host` file using Raku Hash notation:
 
@@ -130,16 +133,34 @@ One can filter out certain hosts by providing `--tags` cli option:
 sparrowdo --sparrowfile=database.raku --tags=database,prod --host=hosts.raku
 ```
 
-This command will queus builds only for hosts having `database` and `prod` tags.
+This command will queues builds only for hosts having `database` and `prod` tags.
+
+## key/value pairs
+
+To assign key/value parameters to hosts use `tags` with `key=value` syntax:
+
+```raku
+%(
+    host => "192.168.0.1",
+    tags => "nginx,port=443"
+)
+```
+
+To handle `key/value` pairs use standard Raku Hash mechanism:
+
+```raku
+
+my $port = tags()<nginx-port>
+```
 
 ## Existing IAAS tools integration
 
 Sparrowdo integrates well with some well known infrastructure provision tools, for examle with Terraform. Main workflow is one
 first deploy cloud infrastructure using a dedicated tool, and then provision hosts using Sparrowdo.
 
-### Terraform intsegration
+### Terraform integration
 
-As Terrafrom keeps hosts configuration in `state` JSON file, it's very easy to parse it and feed hosts into sparrowdo:
+As Terraform keeps hosts configuration in `state` JSON file, it's very easy to parse it and feed hosts into sparrowdo:
 
 `hosts.raku:`
 

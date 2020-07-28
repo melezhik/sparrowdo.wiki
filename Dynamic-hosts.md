@@ -156,7 +156,7 @@ my $port = tags()<nginx-port>
 You can pass `key/value` tags as cli parameters as well:
 
 ```
-sparrowdo --sparrowfile=database.raku --tags=nginx_port=443 --host=hosts.raku
+sparrowdo --sparrowfile=database.raku --tags=nginx_port=443,mode=production --host=hosts.raku
 ```
 
 

@@ -153,6 +153,14 @@ To handle `key/value` pairs use standard Raku Hash mechanism:
 my $port = tags()<nginx-port>
 ```
 
+You can pass `key/value` tags as cli parameters as well:
+
+```
+sparrowdo --sparrowfile=database.raku --tags=nginx_port=443 --host=hosts.raku
+```
+
+
+
 ## Existing IAAS tools integration
 
 Sparrowdo integrates well with some well known infrastructure provision tools, for examle with Terraform. Main workflow is one

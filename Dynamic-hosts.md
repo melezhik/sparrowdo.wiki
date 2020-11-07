@@ -178,6 +178,7 @@ Names.
 
 To give hosts descriptive names, that will be visible in Sparky reports one can use `name` key:
 
+```raku
 %( 
    host => "localhost",
    tags => %(
@@ -186,6 +187,7 @@ To give hosts descriptive names, that will be visible in Sparky reports one can 
    ),
    name => "web server"
 );
+```
 
 ## Existing IAAS tools integration
 

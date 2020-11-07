@@ -174,6 +174,19 @@ You can pass `key/value` tags as cli parameters as well:
 sparrowdo --sparrowfile=database.raku --tags=nginx_port=443,mode=production --host=hosts.raku
 ```
 
+Names.
+
+To give hosts descriptive names, that will be visible in Sparky reports one can use `name` key:
+
+%( 
+   host => "localhost",
+   tags => %(
+     server => "nginx",
+     port => "443" 
+   ),
+   name => "web server"
+);
+
 ## Existing IAAS tools integration
 
 Sparrowdo integrates well with some well known infrastructure provision tools, for examle with Terraform. Main workflow is one

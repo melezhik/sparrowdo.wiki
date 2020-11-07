@@ -32,13 +32,13 @@ cd sparky
 zef install .
 
 # Initialize Sparky DB
-raku db-init.pl6
+raku db-init.raku
 
 # Run Sparky daemon
 nohup sparkyd &
 
 # Run Sparky Web UI
-nohup raku bin/sparky-web.pl6 &
+nohup raku bin/sparky-web.raku &
 ```
 
 ## Install Sparrowdo

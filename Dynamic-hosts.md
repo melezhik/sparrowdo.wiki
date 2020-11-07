@@ -124,7 +124,10 @@ if tags()<loadbalancer> or tags()<frontend> {
 One can attach more then one tag using `,` separator:
 
 ```raku
- %( tag => "database,dev" );
+%(
+  host => "192.168.0.1", 
+  tags => "database,dev" 
+);
 ```
 
 One can filter out certain hosts by providing `--tags` cli option:
@@ -142,8 +145,20 @@ To assign key/value parameters to hosts use `tags` with `key=value` syntax:
 ```raku
 %(
     host => "192.168.0.1",
-    tags => "nginx,port=443"
+    tags => "server=nginx,port=443"
 )
+```
+
+Alternatively one can use Raku hashes for tags:
+
+```raku
+%( 
+   host => "localhost",
+   tags => %(
+     server => "nginx",
+     port => "443" 
+   ) 
+);
 ```
 
 To handle `key/value` pairs use standard Raku Hash mechanism:
@@ -158,8 +173,6 @@ You can pass `key/value` tags as cli parameters as well:
 ```
 sparrowdo --sparrowfile=database.raku --tags=nginx_port=443,mode=production --host=hosts.raku
 ```
-
-
 
 ## Existing IAAS tools integration
 

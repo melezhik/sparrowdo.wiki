@@ -161,6 +161,16 @@ Alternatively one can use Raku hashes for tags:
 );
 ```
 
+Or as Raku Arrays:
+
+```raku
+%( 
+   host => "localhost",
+   tags => [ "frontend", "dev" ]
+);
+```
+
+
 To handle `key/value` pairs use standard Raku Hash mechanism:
 
 ```raku
